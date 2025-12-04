@@ -1,0 +1,6 @@
+#! /bin/sh
+
+# convert mac text file to unix
+
+cat $1 | tr '\015' '\012' > $1.unix
+

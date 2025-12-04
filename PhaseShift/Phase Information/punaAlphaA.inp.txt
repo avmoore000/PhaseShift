@@ -1,0 +1,238 @@
+78
+28
+P 120 125 137 142 143 149 151 164 169 188 194 201 216 231 396 428 482 485 499 500 503 517 532 543 603 613 637 664
+SMSSSSSSSSSMMSSSSSSSSSSSSSSS
+KGM280                           
+G 2 G C G C C A T C C 1 2 T G C C C C A C C C G T C C C
+G 2 G C G C T A T C T 1 2 T G C C T C A C C C G T C C T
+KGM301                           
+G 2 G C G C C A T C C 3 3 T G C C C C A C C C G T C C C
+G 2 G C G T C A T C C 3 3 T G C C C C A C T C G T T C C
+KGM316                           
+G 2 G C G C C A T C C 1 2 C G C C C C A C C C A T C C C
+G 2 G C G T C A T C C 3 2 C G C C C C A C T C G T C T T
+KGM318                           
+G 2 G C G C C A T C C 1 1 C G C C C C A C T C G T C C C
+G 3 G T G C C A T C C 3 3 T G C C C C A C T C G T C C C
+KGM321                           
+G 2 G C G C C A T C C 1 2 C G C C C C A C T C G T C C C
+G 2 G C G T C A T C C 3 3 C G C C C C A C T C G T C C C
+KGM327                           
+G 2 G C G C C A T T C 2 2 C G C C C C A C C C G T C C C
+G 2 G C G C C A T T C 3 3 C G C C C C A C C C G T C C C
+JT0015                           
+G 2 A C G C C A T C C 3 3 C G C C C C A C C C G T C C C
+G 3 G T G C C A T T C 3 3 T G C C C C A C T C G T C C C
+JT0035                           
+G 2 G C G C C A T T C 3 3 C G C C C C A C C C G T C C C
+G 2 G C G C C A T T C 3 3 C G C C C C A C C C G T C C C
+REW343                           
+G 2 G C A C C A T C C 3 3 T G C C C C A C C C G T C C C
+G 2 G C A C C A T C C 3 3 T G C C C C A C C C G T C C C
+KGM703                           
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+KGM724                           
+G 2 G C G C C A T C C 2 1 C G C C C C A C C C G T C C C
+G 3 G T G C C A T C C 3 3 C G C C C C G C C T G T T C C
+KGM760                           
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+G 2 G C G C C A T T C 3 3 C G C C C C A T C C G T C C C
+KGM761                           
+G 2 G C A C C A T C C 3 3 T G C C C C A C C C G T C C C
+G 2 G C A C C A T C C 3 3 T G C C C C A C C C G T C C C
+KGM762                           
+A 1 G C G C C A C C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C G T T C 2 3 C G C C C C A C T C G T T C C
+KGM763                           
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+KGM764                           
+A 1 G C G C C A C C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C G T T C 2 3 C G C C C C A C T C G T T C C
+KGM788                           
+G 3 G T G C C A T C C 3 1 C A C C C C A C C C G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM792                           
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+G 2 G C G C C A T T C 3 3 C G C C C C A C C C G T C C C
+KGM793                           
+A 1 G C G C C A C C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C G T T C 2 3 C G C C C C A C T C G T T C C
+JT0095                           
+G 2 G C G T C A T C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C A T C C 1 2 C G C C C C A C T C G T C C C
+JT0096                           
+G 2 G C G C C A T C C 1 2 C G C C C C A C T C G T C C C
+G 2 G C G T C A T C C 3 3 C G C C C C A C T C G T C C C
+JT0097                           
+G 2 G C G C T A T C T 1 2 T G C C C C A C C C G T C C C
+G 2 G C G C T A T C T 2 2 T G C C T C A C T C G T C C C
+JT0098                           
+G 2 G C G C C A C C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C G T C C 3 3 C G C C C C A C T C G T T C C
+JT0100                           
+G 2 G C G C C A T C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G C C A T C C 1 2 C G C T C C A C C C G T C C C
+JT0101                           
+G 2 G C G C C A C C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C G T C C 1 2 C G C C C C A C T C G T C C C
+JT0102                           
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+G 2 G C G C C A T T C 2 3 C G C C C C A C C C G T C C C
+JT0103                           
+G 3 G T G C C A T C C 3 1 C G C C C C A C C C G T C C C
+G 3 G T G C C A T C C 3 2 C G C C C C G T C T G T T C C
+JT0104                           
+G 1 G C G C C A C C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C G T T C 2 3 C G C C C C A C T C G T T C C
+JT0105                           
+G 2 G C G T C A C C C 1 1 C G C C C C A C C C G T C C C
+G 2 G C G T C G T C C 1 2 C G C C C C A C T C G T C C C
+JT0106                           
+G 2 G C G C C G T C C 3 3 C G C C C C A C C C G T C C C
+G 2 G C G C C G T C C 3 3 C G C C C C A C C C G T C C C
+JT0107                           
+G 2 G C G C C A T C C 2 3 C G C C C C A C C C G T C C C
+G 2 G C G T C A T T C 2 3 T G C C C C A C C C G T C C C
+JT0108                           
+G 1 G C G C C A C C C 1 2 C G C C C C A C C C G T C C C
+G 2 G C G T C G T C C 1 2 C G C C C C A C T C G T C C C
+JT0110                           
+G 3 G T G C C A C C C 3 1 C G C C C C A C C C G T T C C
+G 3 G T G T C G T C C 3 2 C G C C C C G C T T G T T C C
+JT0112                           
+G 2 G C G C C A C C C 1 2 C G C C C C A C C C A T C C C
+G 2 G C G C C G T C C 3 2 C G C C C C A C T C G T C T T
+JT0113                           
+G 2 G C G C C A T C C 1 2 T G C C C C A C C C G T C C C
+G 2 G C G C C A T C C 3 3 T G C C C C A C C C G T C C T
+KGM446                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+KGM447                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G C C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM480                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM488                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM489                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G T C C T G C C T G T C C C
+KGM493                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM494                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM495                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM523                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM524                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM536                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM547                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM548                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KGM549                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G C C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW095                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW096                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW097                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW098                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW099                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW105                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW106                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW110                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW114                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW116                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C T G C C T G T C C C
+REW123                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW135                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C T G C C T G T C C C
+REW136                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW137                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW141                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW149                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW156                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW243                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW244                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW245                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW246                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW262                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+REW263                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW264                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW288                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+KM1078                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+KM1079                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+REW684                           
+G 3 G T G C C A T C C 3 1 C G C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C T G C C T G T C C C
+REW694                           
+G 3 G T G C C A T C C 3 1 C A C C C C G C C T G T C C C
+G 3 G T G C C A T C C 3 1 C G C C C T G C C T G T C C C

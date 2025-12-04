@@ -1,0 +1,114 @@
+#NEXUS
+
+Begin DATA;
+        Dimensions ntax=1 nchar=20;
+        Format datatype=NUCLEOTIDE gap=-;
+        Matrix
+        [       1         11        ]
+        [       |         |         ]
+        sample1 aaaaaaaaaaaatttttttt
+        sample2 aaaaaaaaaaaatttttttt
+
+;
+End;
+
+----------------------------------------------------------------------------
+
+
+Ignore #NEXUS
+Tell program to look for 1st line after 'Matrix'
+Ignore everything in brackets
+# samples and # char are defined on 'Dimensions' line (instead of defined 
+by user)
+Done reading data at semicolon
+
+
+
+
+Program would still need to prompt user for the mult-allelic positions?
+
+Answer 0 for non or whatever...
+
+
+
+
+
+
+**************************
+
+Kevin G. McCracken
+Institute of Arctic Biology &
+Department of Biology and Wildlife
+University of Alaska Fairbanks
+Fairbanks, Alaska 99775
+office (907) 474-6419 Rm. 028 MUS
+fax    (907) 474-6967
+email: fnkgm@uaf.edu
+www.iab.uaf.edu/~kevin_mccracken/
+
+Andrew,
+
+I thought more about the design of PhaseOut last night.
+
+The example phase outfile I sent you a couple days ago was for bi-allelic 
+data.  When there are multi-allelic data the outfile differs slightly in 
+that there are #s for the multi-allelic positions and a space comes before 
+and after each of these positions (see attached file).
+
+We also neglected to deal with the Zs coding the gaps since these will 
+need to be replaced with '-' in the resulting file.
+
+So I think we should modify the plan for this program:
+
+I think we should approach the problem in 2 steps:
+
+1-Convert the allele definitions (in the top block titled 'BEGIN 
+LIST_SUMMARY') to a separate nexus file.
+
+2-Use that nexus file to rewrite the seqs for each geotype.
+
+So for step 1:
+
+1. The program would read X number of alleles between 'BEGIN LIST_SUMMARY' 
+and 'END LIST_SUMMARY'.
+
+2. Write these to nexus file with a header indicating # individuals and # 
+postions.
+
+*in this case # individuals is simply the number of alleles (not 2X)
+
+3. Replace Z with -
+
+4. Replace 1, 2, 3, 4, 5 with A, C, G, T respectively
+
+5 Remove spaces before and after 1, 2, 3, 4, and 5
+
+Then for step 2, use this nexus file as the input file (allele 
+definitions) to convert the numeric genotype definitions (to sequence 
+genotypes).
+
+Thus, the program would create 2 nexus files---1 for the allele 
+definitions and a second for the genotypes for all individuals.
+
+Let's talk it though since this may not all be 100% clear.
+
+Should be easier to program this way and will kill two birds with one 
+stone.
+
+Kevin
+
+Andrew,
+
+Here is example output file with multi-allelic snps.  Only difference is 
+that 1,2,3,4,5 are used for those positions and there are blank spaces 
+both sides of those positions.
+
+So numbers need to be replaced and spaces removed.
+
+Thanks!
+
+See you tomorrow.
+
+Kevin
+
+
